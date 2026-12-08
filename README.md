@@ -280,6 +280,16 @@ Beyond VSTs and hardware, **ANKS Labs also develops methods**: musical-AI prompt
 
 ## SHARING, LICENCES & CONTRIBUTIONS / PARTAGE ET CONTRIBUTIONS
 
+### Attribution / Reconnaissance du travail
+
+**FR —** ANKS Labs encourage la réutilisation de ses contributions originales lorsque la licence du projet le permet. Si vous construisez un nouvel instrument ou effet à partir de notre code, merci de créditer **Aniki Shad / ANKS Labs**, d'indiquer le projet source et de conserver les mentions requises par sa licence. Les auteurs et licences des composants tiers doivent également être respectés. Les conditions juridiquement applicables restent celles de chaque dépôt, notamment son éventuel fichier `ATTRIBUTION.md`. Cette politique ne change aucune licence et ne rend pas les dépôts sans licence librement réutilisables.
+
+**EN —** ANKS Labs welcomes reuse of its original contributions where the project licence permits it. When building on our code, please credit **Aniki Shad / ANKS Labs**, identify the original project and preserve the notices required by its licence. Respect all third-party authors and licences as well. Each repository's applicable licence and any attribution terms govern reuse; this policy does not relicense any project.
+
+Suggested credit: **Based on code from [project name] — Aniki Shad / ANKS Labs.**
+
+
+
 **ANKS Labs** encourage les tests, les retours, les forks et le partage des améliorations. Mais **un dépôt public n'est pas automatiquement un logiciel libre** : vérifiez la licence propre à chaque projet avant de copier, modifier ou redistribuer son code. Les portages de Music Tribe et l'étude de Mango restent soumis aux licences de leurs auteurs et composants respectifs. Les noms de marques appartiennent à leurs titulaires ; ces expérimentations sont indépendantes.
 
 **ANKS Labs** welcomes testing, feedback, forks and shared improvements. However, **a public repository is not automatically open-source software**: check its actual licence before copying, modifying or redistributing code. Music Tribe adaptations and Mango research remain subject to their authors' and dependencies' licences. Trademarks belong to their owners; these projects are independent.
