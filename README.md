@@ -16,7 +16,7 @@
 
 <div align="center">
 
-[**SYNTHS, DRUMS & SEQUENCERS**](#synthesizers-drum-machines--sequencers) · [**MIDI / AUTOMATION**](#midi-generation--automation) · [**EFFECTS**](#audio-effects--processors) · [**APPLICATIONS**](#standalone-applications)
+[**DRUM MACHINES & SEQUENCERS**](#drum-machines--sequencers) · [**SYNTHESIZERS**](#synthesizers) · [**GROOVEBOXES**](#grooveboxes) · [**MIDI / AUTOMATION**](#midi-generation--automation) · [**EFFECTS**](#audio-effects--processors) · [**APPLICATIONS**](#standalone-applications)
 
 <sub>Le bouton rouge **TÉLÉCHARGER / DOWNLOAD** affiche la version publiée et ouvre la **page des releases**, avec la version la plus récente en haut, ses fichiers à télécharger et l’historique des versions précédentes. Les préversions (*pre-releases*) sont incluses. / The red **DOWNLOAD** button opens the full **Releases page**: newest published version first, downloadable files and earlier version history, including pre-releases.</sub>
 
@@ -24,7 +24,7 @@
 
 ---
 
-## SYNTHESIZERS, DRUM MACHINES & SEQUENCERS
+## DRUM MACHINES & SEQUENCERS
 
 <a href="https://github.com/olivershadd-star/Berhinger-Kick"><img src="assets/projects/kick.svg" width="100%" alt="KICK — illustration technique ANKS Labs" /></a>
 
@@ -51,6 +51,8 @@
 
 
 ---
+
+## SYNTHESIZERS
 
 <a href="https://github.com/olivershadd-star/MS1"><img src="assets/projects/ms1.svg" width="100%" alt="MS1 — illustration technique ANKS Labs" /></a>
 
@@ -100,6 +102,34 @@
 <a href="https://github.com/olivershadd-star/SWARM/releases"><img src="https://img.shields.io/github/v/release/olivershadd-star/SWARM?include_prereleases&sort=date&display_name=tag&style=for-the-badge&logo=github&logoColor=F7FAFF&label=T%C3%89L%C3%89CHARGER%20%2F%20DOWNLOAD&labelColor=10151E&color=EF343E" alt="Télécharger la dernière version de SWARM / Download the latest SWARM" /></a>
 
 <sub>**Prototype · validation complète Windows/VST3 à poursuivre** · [Dépôt & architecture](https://github.com/olivershadd-star/SWARM) · [Toutes les versions](https://github.com/olivershadd-star/SWARM/releases)</sub>
+
+
+---
+
+## GROOVEBOXES
+
+<a href="https://github.com/olivershadd-star/RMC7"><img src="assets/projects/rmc7.svg" width="100%" alt="RMC7 — illustration technique ANKS Labs" /></a>
+
+**RMC7** — **Groovebox à six pistes** pour Windows, proposée en **VST3 et application autonome**. Séquenceur avec 16 clips par piste, pistes de batterie, synthèse TONE, sampler et looper, scènes, automatisations, effets et fonctions Scatter. Sa façade et sa navigation s'inspirent des grooveboxes Roland, mais le projet est indépendant. Chargement de samples personnels et kits de batterie synthétisés.
+
+*A six-track Windows groovebox in VST3 and standalone formats, with clip sequencing, drum and synthesis tracks, sampling, looping, scenes and performance effects. Independently developed, with a hardware-inspired workflow.*
+
+<a href="https://github.com/olivershadd-star/RMC7/releases"><img src="https://img.shields.io/github/v/release/olivershadd-star/RMC7?include_prereleases&sort=date&display_name=tag&style=for-the-badge&logo=github&logoColor=F7FAFF&label=T%C3%89L%C3%89CHARGER%20%2F%20DOWNLOAD&labelColor=10151E&color=EF343E" alt="Télécharger la dernière version de RMC7 / Download the latest RMC7" /></a>
+
+<sub>**Développement actif · Windows VST3 + standalone** · [Dépôt & mode d'emploi](https://github.com/olivershadd-star/RMC7) · [Toutes les versions](https://github.com/olivershadd-star/RMC7/releases)</sub>
+
+
+---
+
+<a href="https://github.com/olivershadd-star/LABS-ONE"><img src="assets/projects/labs-one.svg" width="100%" alt="LABS ONE — illustration technique ANKS Labs" /></a>
+
+**LABS ONE** — **Groovebox portable Windows à seize pads** associant samples et instruments intégrés. Dans **TONE**, possibilité de charger les moteurs **MS1** ou **MODULAR** ; programmation en STEP, jeu et édition en KEYBOARD, arpégiateur, blocs de patterns, scènes avec crossfader et export WAV du master ou des pistes séparées. La version distribuée comprend une démo et un guide d'utilisation.
+
+*A portable 16-pad Windows groovebox combining samples with integrated MS1 and MODULAR synth engines. Step programming, piano-roll editing, arpeggiator, pattern blocks, crossfading and WAV master or stem export.*
+
+<a href="https://github.com/olivershadd-star/LABS-ONE/releases"><img src="https://img.shields.io/github/v/release/olivershadd-star/LABS-ONE?include_prereleases&sort=date&display_name=tag&style=for-the-badge&logo=github&logoColor=F7FAFF&label=T%C3%89L%C3%89CHARGER%20%2F%20DOWNLOAD&labelColor=10151E&color=EF343E" alt="Télécharger la dernière version de LABS ONE / Download the latest LABS ONE" /></a>
+
+<sub>**Groovebox Windows portable · version de développement** · [Dépôt & mode d'emploi](https://github.com/olivershadd-star/LABS-ONE) · [Toutes les versions](https://github.com/olivershadd-star/LABS-ONE/releases)</sub>
 
 
 ---
