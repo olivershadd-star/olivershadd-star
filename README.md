@@ -18,7 +18,7 @@
 
 [**SYNTHS, DRUMS & SEQUENCERS**](#synthesizers-drum-machines--sequencers) · [**MIDI / AUTOMATION**](#midi-generation--automation) · [**EFFECTS**](#audio-effects--processors) · [**APPLICATIONS**](#standalone-applications)
 
-<sub>Le bouton rouge **TÉLÉCHARGER** de chaque projet affiche toujours le numéro de la **dernière version** et mène directement à son téléchargement, sans passer par le code. / The red **DOWNLOAD** button always shows the **latest version** number and takes you straight to it.</sub>
+<sub>Le bouton rouge **TÉLÉCHARGER / DOWNLOAD** affiche la version publiée et ouvre la **page des releases**, avec la version la plus récente en haut, ses fichiers à télécharger et l’historique des versions précédentes. Les préversions (*pre-releases*) sont incluses. / The red **DOWNLOAD** button opens the full **Releases page**: newest published version first, downloadable files and earlier version history, including pre-releases.</sub>
 
 </div>
 
@@ -32,7 +32,7 @@
 
 *An independent Windows port of the original KICK drum machine. Sequencer first, expanded groovebox later.*
 
-<a href="https://github.com/olivershadd-star/Berhinger-Kick/releases/latest"><img src="https://img.shields.io/github/v/release/olivershadd-star/Berhinger-Kick?include_prereleases&sort=date&display_name=tag&style=for-the-badge&logo=github&logoColor=F7FAFF&label=T%C3%89L%C3%89CHARGER%20%2F%20DOWNLOAD&labelColor=10151E&color=EF343E" alt="Télécharger la dernière version de KICK / Download the latest KICK" /></a>
+<a href="https://github.com/olivershadd-star/Berhinger-Kick/releases"><img src="https://img.shields.io/github/v/release/olivershadd-star/Berhinger-Kick?include_prereleases&sort=date&display_name=tag&style=for-the-badge&logo=github&logoColor=F7FAFF&label=T%C3%89L%C3%89CHARGER%20%2F%20DOWNLOAD&labelColor=10151E&color=EF343E" alt="Télécharger la dernière version de KICK / Download the latest KICK" /></a>
 
 <sub>**Preview · version de test** · [Dépôt](https://github.com/olivershadd-star/Berhinger-Kick) · [Toutes les versions](https://github.com/olivershadd-star/Berhinger-Kick/releases)</sub>
 
@@ -45,7 +45,7 @@
 
 *A free step sequencer for Windows, as a standalone app and a VST3 for Ableton Live: per-step parameter locks, trig conditions, per-track length and speed, scenes, sample and MIDI tracks. Inspired by the Elektron workflow; an independent project.*
 
-<a href="https://github.com/olivershadd-star/KINETAKT/releases/latest"><img src="https://img.shields.io/github/v/release/olivershadd-star/KINETAKT?include_prereleases&sort=date&display_name=tag&style=for-the-badge&logo=github&logoColor=F7FAFF&label=T%C3%89L%C3%89CHARGER%20%2F%20DOWNLOAD&labelColor=10151E&color=EF343E" alt="Télécharger la dernière version de KINETAKT / Download the latest KINETAKT" /></a>
+<a href="https://github.com/olivershadd-star/KINETAKT/releases"><img src="https://img.shields.io/github/v/release/olivershadd-star/KINETAKT?include_prereleases&sort=date&display_name=tag&style=for-the-badge&logo=github&logoColor=F7FAFF&label=T%C3%89L%C3%89CHARGER%20%2F%20DOWNLOAD&labelColor=10151E&color=EF343E" alt="Télécharger la dernière version de KINETAKT / Download the latest KINETAKT" /></a>
 
 <sub>**Preview · application Windows + VST3** · [Dépôt & mode d'emploi](https://github.com/olivershadd-star/KINETAKT) · [Toutes les versions](https://github.com/olivershadd-star/KINETAKT/releases)</sub>
 
@@ -58,7 +58,7 @@
 
 *A wavetable synthesizer with modulation, effects, presets and sequencing — actively developed, not yet a polished final release.*
 
-<a href="https://github.com/olivershadd-star/MS1/releases/latest"><img src="https://img.shields.io/github/v/release/olivershadd-star/MS1?include_prereleases&sort=date&display_name=tag&style=for-the-badge&logo=github&logoColor=F7FAFF&label=T%C3%89L%C3%89CHARGER%20%2F%20DOWNLOAD&labelColor=10151E&color=EF343E" alt="Télécharger la dernière version de MS1 / Download the latest MS1" /></a>
+<a href="https://github.com/olivershadd-star/MS1/releases"><img src="https://img.shields.io/github/v/release/olivershadd-star/MS1?include_prereleases&sort=date&display_name=tag&style=for-the-badge&logo=github&logoColor=F7FAFF&label=T%C3%89L%C3%89CHARGER%20%2F%20DOWNLOAD&labelColor=10151E&color=EF343E" alt="Télécharger la dernière version de MS1 / Download the latest MS1" /></a>
 
 <sub>**Version de test · développement actif** · [Dépôt](https://github.com/olivershadd-star/MS1) · [Toutes les versions](https://github.com/olivershadd-star/MS1/releases)</sub>
 
@@ -71,7 +71,7 @@
 
 *Hybrid synthesis and sound-design laboratory with six effect slots and thirteen DSP treatments.*
 
-<a href="https://github.com/olivershadd-star/MODULAR/releases/latest"><img src="https://img.shields.io/github/v/release/olivershadd-star/MODULAR?include_prereleases&sort=date&display_name=tag&style=for-the-badge&logo=github&logoColor=F7FAFF&label=T%C3%89L%C3%89CHARGER%20%2F%20DOWNLOAD&labelColor=10151E&color=EF343E" alt="Télécharger la dernière version de MODULAR / Download the latest MODULAR" /></a>
+<a href="https://github.com/olivershadd-star/MODULAR/releases"><img src="https://img.shields.io/github/v/release/olivershadd-star/MODULAR?include_prereleases&sort=date&display_name=tag&style=for-the-badge&logo=github&logoColor=F7FAFF&label=T%C3%89L%C3%89CHARGER%20%2F%20DOWNLOAD&labelColor=10151E&color=EF343E" alt="Télécharger la dernière version de MODULAR / Download the latest MODULAR" /></a>
 
 <sub>**Expérimental** · [Dépôt & documentation](https://github.com/olivershadd-star/MODULAR) · [Toutes les versions](https://github.com/olivershadd-star/MODULAR/releases)</sub>
 
@@ -84,7 +84,7 @@
 
 *Original semi-modular synth with virtual patch cables, CV modulation, sequencer and a separate percussion voice.*
 
-<a href="https://github.com/olivershadd-star/MOOGER/releases/latest"><img src="https://img.shields.io/github/v/release/olivershadd-star/MOOGER?include_prereleases&sort=date&display_name=tag&style=for-the-badge&logo=github&logoColor=F7FAFF&label=T%C3%89L%C3%89CHARGER%20%2F%20DOWNLOAD&labelColor=10151E&color=EF343E" alt="Télécharger la dernière version de MOOGER / Download the latest MOOGER" /></a>
+<a href="https://github.com/olivershadd-star/MOOGER/releases"><img src="https://img.shields.io/github/v/release/olivershadd-star/MOOGER?include_prereleases&sort=date&display_name=tag&style=for-the-badge&logo=github&logoColor=F7FAFF&label=T%C3%89L%C3%89CHARGER%20%2F%20DOWNLOAD&labelColor=10151E&color=EF343E" alt="Télécharger la dernière version de MOOGER / Download the latest MOOGER" /></a>
 
 <sub>**Prototype · tests Windows documentés** · [Dépôt](https://github.com/olivershadd-star/MOOGER) · [Toutes les versions](https://github.com/olivershadd-star/MOOGER/releases)</sub>
 
@@ -97,7 +97,7 @@
 
 *Dual oscillator-swarm synthesis with four-scene XY morphing and expressive timbral motion.*
 
-<a href="https://github.com/olivershadd-star/SWARM/releases/latest"><img src="https://img.shields.io/github/v/release/olivershadd-star/SWARM?include_prereleases&sort=date&display_name=tag&style=for-the-badge&logo=github&logoColor=F7FAFF&label=T%C3%89L%C3%89CHARGER%20%2F%20DOWNLOAD&labelColor=10151E&color=EF343E" alt="Télécharger la dernière version de SWARM / Download the latest SWARM" /></a>
+<a href="https://github.com/olivershadd-star/SWARM/releases"><img src="https://img.shields.io/github/v/release/olivershadd-star/SWARM?include_prereleases&sort=date&display_name=tag&style=for-the-badge&logo=github&logoColor=F7FAFF&label=T%C3%89L%C3%89CHARGER%20%2F%20DOWNLOAD&labelColor=10151E&color=EF343E" alt="Télécharger la dernière version de SWARM / Download the latest SWARM" /></a>
 
 <sub>**Prototype · validation complète Windows/VST3 à poursuivre** · [Dépôt & architecture](https://github.com/olivershadd-star/SWARM) · [Toutes les versions](https://github.com/olivershadd-star/SWARM/releases)</sub>
 
@@ -112,7 +112,7 @@
 
 *A Max for Live MIDI idea generator: rhythmic and melodic lines, guided variation and Ableton clip writing.*
 
-<a href="https://github.com/olivershadd-star/MLG-Alpha/releases/latest"><img src="https://img.shields.io/github/v/release/olivershadd-star/MLG-Alpha?include_prereleases&sort=date&display_name=tag&style=for-the-badge&logo=github&logoColor=F7FAFF&label=T%C3%89L%C3%89CHARGER%20%2F%20DOWNLOAD&labelColor=10151E&color=EF343E" alt="Télécharger la dernière version de MLG ALPHA / Download the latest MLG ALPHA" /></a>
+<a href="https://github.com/olivershadd-star/MLG-Alpha/releases"><img src="https://img.shields.io/github/v/release/olivershadd-star/MLG-Alpha?include_prereleases&sort=date&display_name=tag&style=for-the-badge&logo=github&logoColor=F7FAFF&label=T%C3%89L%C3%89CHARGER%20%2F%20DOWNLOAD&labelColor=10151E&color=EF343E" alt="Télécharger la dernière version de MLG ALPHA / Download the latest MLG ALPHA" /></a>
 
 <sub>**Alpha · Max for Live (+ VST3 optionnel dans le même ZIP)** · [Dépôt & mode d'emploi](https://github.com/olivershadd-star/MLG-Alpha) · [Toutes les versions](https://github.com/olivershadd-star/MLG-Alpha/releases)</sub>
 
@@ -125,7 +125,7 @@
 
 *Draw up to eight MIDI CC automation curves in a dedicated Max for Live editor, with export and editable destinations.*
 
-<a href="https://github.com/olivershadd-star/CURVE-EDITOR-M4L/releases/latest"><img src="https://img.shields.io/github/v/release/olivershadd-star/CURVE-EDITOR-M4L?include_prereleases&sort=date&display_name=tag&style=for-the-badge&logo=github&logoColor=F7FAFF&label=T%C3%89L%C3%89CHARGER%20%2F%20DOWNLOAD&labelColor=10151E&color=EF343E" alt="Télécharger la dernière version de CURVE EDITOR M4L / Download the latest CURVE EDITOR M4L" /></a>
+<a href="https://github.com/olivershadd-star/CURVE-EDITOR-M4L/releases"><img src="https://img.shields.io/github/v/release/olivershadd-star/CURVE-EDITOR-M4L?include_prereleases&sort=date&display_name=tag&style=for-the-badge&logo=github&logoColor=F7FAFF&label=T%C3%89L%C3%89CHARGER%20%2F%20DOWNLOAD&labelColor=10151E&color=EF343E" alt="Télécharger la dernière version de CURVE EDITOR M4L / Download the latest CURVE EDITOR M4L" /></a>
 
 <sub>**Module Max for Live en développement** · [Dépôt, installation & tests](https://github.com/olivershadd-star/CURVE-EDITOR-M4L) · [Toutes les versions](https://github.com/olivershadd-star/CURVE-EDITOR-M4L/releases)</sub>
 
@@ -140,7 +140,7 @@
 
 *A unified home for twenty-three effects under development, including the Triple Drive distortion engine.*
 
-<a href="https://github.com/olivershadd-star/ANKS-FX-SUITE/releases/latest"><img src="https://img.shields.io/github/v/release/olivershadd-star/ANKS-FX-SUITE?include_prereleases&sort=date&display_name=tag&style=for-the-badge&logo=github&logoColor=F7FAFF&label=T%C3%89L%C3%89CHARGER%20%2F%20DOWNLOAD&labelColor=10151E&color=EF343E" alt="Télécharger la dernière version de ANKS FX SUITE / Download the latest ANKS FX SUITE" /></a>
+<a href="https://github.com/olivershadd-star/ANKS-FX-SUITE/releases"><img src="https://img.shields.io/github/v/release/olivershadd-star/ANKS-FX-SUITE?include_prereleases&sort=date&display_name=tag&style=for-the-badge&logo=github&logoColor=F7FAFF&label=T%C3%89L%C3%89CHARGER%20%2F%20DOWNLOAD&labelColor=10151E&color=EF343E" alt="Télécharger la dernière version de ANKS FX SUITE / Download the latest ANKS FX SUITE" /></a>
 
 <sub>**Suite FX en chantier · les 23 effets dans un seul ZIP** · [Dépôt de la suite](https://github.com/olivershadd-star/ANKS-FX-SUITE) · [Toutes les versions](https://github.com/olivershadd-star/ANKS-FX-SUITE/releases)</sub>
 
@@ -153,7 +153,7 @@
 
 *Sequenced two-deck beat juggling, with timed cuts, scratch-like movements and four editable patterns.*
 
-<a href="https://github.com/olivershadd-star/BEAT-JUGGLING/releases/latest"><img src="https://img.shields.io/github/v/release/olivershadd-star/BEAT-JUGGLING?include_prereleases&sort=date&display_name=tag&style=for-the-badge&logo=github&logoColor=F7FAFF&label=T%C3%89L%C3%89CHARGER%20%2F%20DOWNLOAD&labelColor=10151E&color=EF343E" alt="Télécharger la dernière version de BEAT JUGGLING / Download the latest BEAT JUGGLING" /></a>
+<a href="https://github.com/olivershadd-star/BEAT-JUGGLING/releases"><img src="https://img.shields.io/github/v/release/olivershadd-star/BEAT-JUGGLING?include_prereleases&sort=date&display_name=tag&style=for-the-badge&logo=github&logoColor=F7FAFF&label=T%C3%89L%C3%89CHARGER%20%2F%20DOWNLOAD&labelColor=10151E&color=EF343E" alt="Télécharger la dernière version de BEAT JUGGLING / Download the latest BEAT JUGGLING" /></a>
 
 <sub>**Prototype VST3 + application** · [Dépôt & fonctionnement](https://github.com/olivershadd-star/BEAT-JUGGLING) · [Toutes les versions](https://github.com/olivershadd-star/BEAT-JUGGLING/releases)</sub>
 
@@ -166,7 +166,7 @@
 
 *A rhythmic fragment-capture and repeat processor, including pitch-step patterns.*
 
-<a href="https://github.com/olivershadd-star/FRAGMENT-ENGINE/releases/latest"><img src="https://img.shields.io/github/v/release/olivershadd-star/FRAGMENT-ENGINE?include_prereleases&sort=date&display_name=tag&style=for-the-badge&logo=github&logoColor=F7FAFF&label=T%C3%89L%C3%89CHARGER%20%2F%20DOWNLOAD&labelColor=10151E&color=EF343E" alt="Télécharger la dernière version de FRAGMENT ENGINE / Download the latest FRAGMENT ENGINE" /></a>
+<a href="https://github.com/olivershadd-star/FRAGMENT-ENGINE/releases"><img src="https://img.shields.io/github/v/release/olivershadd-star/FRAGMENT-ENGINE?include_prereleases&sort=date&display_name=tag&style=for-the-badge&logo=github&logoColor=F7FAFF&label=T%C3%89L%C3%89CHARGER%20%2F%20DOWNLOAD&labelColor=10151E&color=EF343E" alt="Télécharger la dernière version de FRAGMENT ENGINE / Download the latest FRAGMENT ENGINE" /></a>
 
 <sub>**Prototype · validation Windows/Ableton à poursuivre** · [Dépôt & documentation](https://github.com/olivershadd-star/FRAGMENT-ENGINE) · [Toutes les versions](https://github.com/olivershadd-star/FRAGMENT-ENGINE/releases)</sub>
 
@@ -181,7 +181,7 @@
 
 *A standalone loop-stacking workspace with sixteen lanes, pattern blocks and Ableton project export. A mobile adaptation is planned, not released.*
 
-<a href="https://github.com/olivershadd-star/STAKER/releases/latest"><img src="https://img.shields.io/github/v/release/olivershadd-star/STAKER?include_prereleases&sort=date&display_name=tag&style=for-the-badge&logo=github&logoColor=F7FAFF&label=T%C3%89L%C3%89CHARGER%20%2F%20DOWNLOAD&labelColor=10151E&color=EF343E" alt="Télécharger la dernière version de STACKER / Download the latest STACKER" /></a>
+<a href="https://github.com/olivershadd-star/STAKER/releases"><img src="https://img.shields.io/github/v/release/olivershadd-star/STAKER?include_prereleases&sort=date&display_name=tag&style=for-the-badge&logo=github&logoColor=F7FAFF&label=T%C3%89L%C3%89CHARGER%20%2F%20DOWNLOAD&labelColor=10151E&color=EF343E" alt="Télécharger la dernière version de STACKER / Download the latest STACKER" /></a>
 
 <sub>**Application Windows en développement** · [Dépôt & mode d'emploi](https://github.com/olivershadd-star/STAKER) · [Toutes les versions](https://github.com/olivershadd-star/STAKER/releases)</sub>
 
