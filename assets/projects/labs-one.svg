@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="LABS ONE — 16-PAD GROOVEBOX / WINDOWS">
+<defs>
+<linearGradient id="bg" x1="0" x2="1" y1=".1" y2=".8"><stop stop-color="#090C13"/><stop offset=".6" stop-color="#171B26"/><stop offset="1" stop-color="#090D15"/></linearGradient>
+<pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" fill="#273648"/></pattern>
+</defs>
+<rect width="1200" height="260" fill="url(#bg)"/><rect width="1200" height="260" fill="url(#dots)" opacity=".78"/>
+<path d="M20 220L322 220L357 196H570L596 216H730L780 169H914L967 121H1200" fill="none" stroke="#EF343E" stroke-width="3" opacity=".58"/>
+<path d="M460 21H630L663 55H836L870 29H1200" fill="none" stroke="#19B9FF" stroke-width="2" opacity=".42"/>
+<path d="M360 76H490L520 98H790L810 79H1200" fill="none" stroke="#F5C343" stroke-width="2" opacity=".30"/>
+<g fill="#EF343E"><circle cx="596" cy="216" r="5"/><circle cx="780" cy="169" r="4"/><circle cx="967" cy="121" r="4"/></g>
+<rect x="843" y="28" width="307" height="182" rx="2" fill="#0C1420" stroke="#EF343E" stroke-width="3"/>
+<rect x="858" y="42" width="277" height="146" rx="5" fill="#181E28" stroke="#66717D"/>
+<rect x="870" y="51" width="114" height="43" rx="3" fill="#070C14" stroke="#F5C343"/>
+<rect x="1008" y="51" width="114" height="43" rx="3" fill="#070C14" stroke="#EF343E"/>
+<text x="878" y="65" font-size="10" font-family="monospace" fill="#F5C343" font-weight="700">A / TONE</text>
+<text x="1016" y="65" font-size="10" font-family="monospace" fill="#EF343E" font-weight="700">B / SEQ</text>
+<path d="M877 82L886 71L897 84L910 75L923 79L940 68L957 80L978 73" fill="none" stroke="#19B9FF" stroke-width="2"/>
+<path d="M1015 82H1027V74H1040V82H1051V70H1065V82H1077V75H1090V82H1113" fill="none" stroke="#F5C343" stroke-width="2"/><rect x="872" y="105" width="29" height="14" rx="3" fill="#EF343E" stroke="#F5C343" stroke-width="1"/><rect x="907" y="105" width="29" height="14" rx="3" fill="#2F3945" stroke="#768696" stroke-width="1"/><rect x="942" y="105" width="29" height="14" rx="3" fill="#2F3945" stroke="#768696" stroke-width="1"/><rect x="977" y="105" width="29" height="14" rx="3" fill="#2F3945" stroke="#768696" stroke-width="1"/><rect x="872" y="124" width="29" height="14" rx="3" fill="#2F3945" stroke="#768696" stroke-width="1"/><rect x="907" y="124" width="29" height="14" rx="3" fill="#2F3945" stroke="#768696" stroke-width="1"/><rect x="942" y="124" width="29" height="14" rx="3" fill="#2F3945" stroke="#768696" stroke-width="1"/><rect x="977" y="124" width="29" height="14" rx="3" fill="#2F3945" stroke="#768696" stroke-width="1"/><rect x="872" y="143" width="29" height="14" rx="3" fill="#2F3945" stroke="#768696" stroke-width="1"/><rect x="907" y="143" width="29" height="14" rx="3" fill="#2F3945" stroke="#768696" stroke-width="1"/><rect x="942" y="143" width="29" height="14" rx="3" fill="#2F3945" stroke="#768696" stroke-width="1"/><rect x="977" y="143" width="29" height="14" rx="3" fill="#EF343E" stroke="#F5C343" stroke-width="1"/><rect x="872" y="162" width="29" height="14" rx="3" fill="#2F3945" stroke="#768696" stroke-width="1"/><rect x="907" y="162" width="29" height="14" rx="3" fill="#2F3945" stroke="#768696" stroke-width="1"/><rect x="942" y="162" width="29" height="14" rx="3" fill="#EF343E" stroke="#F5C343" stroke-width="1"/><rect x="977" y="162" width="29" height="14" rx="3" fill="#2F3945" stroke="#768696" stroke-width="1"/><circle cx="1032" cy="122" r="9" fill="#182734" stroke="#F5C343" stroke-width="2"/><circle cx="1032" cy="150" r="5" fill="#151F2B" stroke="#19B9FF"/><circle cx="1057" cy="122" r="9" fill="#182734" stroke="#EF343E" stroke-width="2"/><circle cx="1057" cy="150" r="5" fill="#151F2B" stroke="#19B9FF"/><circle cx="1082" cy="122" r="9" fill="#182734" stroke="#F5C343" stroke-width="2"/><circle cx="1082" cy="150" r="5" fill="#151F2B" stroke="#19B9FF"/><circle cx="1107" cy="122" r="9" fill="#182734" stroke="#EF343E" stroke-width="2"/><circle cx="1107" cy="150" r="5" fill="#151F2B" stroke="#19B9FF"/><text x="1010" y="177" font-size="10" font-family="monospace" fill="#F5C343">MS1 · MODULAR</text>
+<text x="50" y="133" font-family="Segoe UI,Arial,sans-serif" font-size="74" letter-spacing="1.5" font-weight="800" fill="#F7FAFF">LABS ONE</text>
+<text x="53" y="177" font-family="Segoe UI,Arial,sans-serif" font-size="17" letter-spacing="1" font-weight="600" fill="#B8C9DD">16-PAD GROOVEBOX / WINDOWS</text>
+<path d="M53 196H740" stroke="#EF343E" stroke-width="3"/>
+<text x="845" y="240" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" fill="#E8F0FA" letter-spacing="1">STANDALONE · PORTABLE</text>
+<rect y="252" width="1200" height="8" fill="#EF343E"/>
+</svg>
